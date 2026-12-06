@@ -1,6 +1,6 @@
 :root{
     --accent: #bdf7fa;
-    --button: #00B8C4;
+    --button: #00838F;
     --headings: #102A43;
     --text: #304356;
 }
@@ -19,7 +19,7 @@ body {
 }
 
 h1, h2, h3, p {
-    margin: 10px;
+    margin: 0 0 10px;
 }
 
 h2 {
@@ -94,6 +94,7 @@ nav a.current{
 #intro {
     margin-top: 90px;
     background-color: var(--accent);
+    border: 2px solid var(--button);
     border-radius: 10px;
     display: flex;
     justify-content: space-between;
@@ -101,7 +102,7 @@ nav a.current{
 }
 
 #intro img {
-    width: 500px;
+    width: 480px;
     margin: 20px;
     border-radius: 10px;
 }
@@ -111,17 +112,26 @@ nav a.current{
     margin-top: 20px;
 }
 
+.overmij h2 {
+    font-size: 24px;
+}
+
+.overmij h3 {
+    margin-top: 20px;
+}
+
 .meerinfoButton {
     background-color: var(--button);
     color: white;
-    width: 150px;
-    height: 30px;
+    width: 200px;
+    height: 40px;
     border-radius: 50px;
     text-align: center;
     line-height: 30px;
-    margin-top: 30px;
+    margin-top: 70px;
     margin-left: 10px;
     margin-bottom: 20px;
+    transition: transform 0.3s ease;
 }
 
 a .meerinfoButton {
@@ -140,13 +150,13 @@ a .meerinfoButton {
 
 a .meerinfoButton:hover {
     transform: scale(1.05);
-    transition: transform 0.3s ease;
 }
 
 .overmij {
-    margin-top: 30px;
+    margin-top: 60px;
     display: flex;
-    align-items: center;
+    flex-wrap: wrap;
+    align-items: flex-start;
 }
 
 .overmij img {
@@ -167,7 +177,7 @@ a .meerinfoButton:hover {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 20px;
     margin-top: 40px;
     margin-bottom: 20px;
 }
@@ -175,7 +185,6 @@ a .meerinfoButton:hover {
 .tile {
     width: 270px;
     height: 210px;
-    margin-right: 20px;
     padding: 10px;
     background-color: var(--accent);
     border-radius: 10px;
@@ -197,12 +206,12 @@ a .meerinfoButton:hover {
     justify-content: center;
 }
 
-.tileimage p {
+/* .tileimage p {
     display: block;
     width: 24px;
     height: 2px;
     background-color: black;
-}
+} */
 
 .tile h3, .tile p {
     text-align: center;
@@ -211,11 +220,11 @@ a .meerinfoButton:hover {
 .navigationtiles a {
     text-decoration: none;
     color: var(--text);
+    transition: transform 0.3s ease;
 }
 
 .navigationtiles a:hover {
     transform: scale(1.05);
-    transition: transform 0.3s ease;
 }
 
 /* Interesses pagina */
@@ -424,13 +433,6 @@ ul {
     border-collapse: collapse;
 }
 
-.certificaten caption {
-    text-align: left;
-    padding: 0 10px 8px;
-    font-size: 14px;
-    color: var(--text);
-}
-
 .certificaten td {
     padding: 12px 10px;
     border-top: 1px solid var(--accent);
@@ -562,4 +564,18 @@ form button {
 
  .contactlink a:hover {
     text-decoration: underline;
+}
+
+
+/* Footer */
+footer {
+    border-top: 2px solid var(--button);
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+    color: var(--text);
 }
