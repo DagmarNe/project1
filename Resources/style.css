@@ -114,7 +114,7 @@ nav a.current{
     border-radius: 10px;
 }
 
-.introText {
+.introtext {
     margin-left: 20px;
     margin-top: 20px;
 }
@@ -127,7 +127,7 @@ nav a.current{
     margin-top: 20px;
 }
 
-.meerinfoButton {
+.meerinfobutton {
     background-color: var(--button);
     color: white;
     width: 200px;
@@ -141,7 +141,7 @@ nav a.current{
     transition: transform 0.3s ease;
 }
 
-a .meerinfoButton {
+a .meerinfobutton {
     color: white;
     display: flex;
     align-items: center;
@@ -154,7 +154,7 @@ a .meerinfoButton {
     color: white;
 }
 
-a .meerinfoButton:hover {
+a .meerinfobutton:hover {
     transform: scale(1.05);
 }
 
@@ -292,12 +292,12 @@ a .meerinfoButton:hover {
     margin-left: 20px;
 }
 
-.tegelErvaring {
+.tegelervaring {
     border: 2px solid var(--button);
     border-radius: 10px;
 }
 
-.tegelErvaring h3, .tegelErvaring p {
+.tegelervaring h3, .tegelervaring p {
     margin-left: 25px;
     margin-bottom: 10px;
     margin-top: 0;
@@ -317,7 +317,7 @@ ul {
     margin-bottom: 0;
 }
 
-.vaardigheidText {
+.vaardigheidtext {
     margin-left: 20px;
     margin-top: 40px;
     margin-bottom: 20px;
@@ -344,11 +344,11 @@ ul {
     padding-left: 40px;
 }
 
-.tegelErvaring {
+.tegelervaring {
     position: relative;
 }
 
-.tegelErvaring::before {
+.tegelervaring::before {
     content: "";
     position: absolute;
     left: -38px;
@@ -359,7 +359,7 @@ ul {
     background-color: var(--button);
 }
 
-.tegelErvaring:not(:last-child)::after {
+.tegelervaring:not(:last-child)::after {
     content: "";
     position: absolute;
     left: -30px;
@@ -376,18 +376,18 @@ ul {
     gap: 20px;
 }
 
-.cvContent {
+.cvcontent {
     flex: 1;
 }
 
-.profielFoto img {
+.profielfoto img {
     display: block;
     width: 200px;
     margin: 30px auto 20px;
     border-radius: 50%;
 }
 
-.sideInfo {
+.sideinfo {
     background-color: var(--accent);
     border: 2px solid var(--button);
     border-radius: 10px;
@@ -396,34 +396,34 @@ ul {
     margin-bottom: 20px;
 }
 
-.sideInfoText {
+.sideinfotext {
     padding: 10px;
 }
 
-.sideInfoText h2 {
+.sideinfotext h2 {
     margin-top: 10px;
 }
 
-.persoonlijkeVaardigheden h4,
-.technischeVaardigheden h4 {
+.persoonlijkevaardigheden h4,
+.technischevaardigheden h4 {
     margin-bottom: 5px;
 }
 
-.persoonlijkeVaardigheden ul,
-.technischeVaardigheden ul,
-.interessesCV ul {
+.persoonlijkevaardigheden ul,
+.technischevaardigheden ul,
+.interessescv ul {
     list-style-type: none;
     margin: 10px;
 }
 
-.sideInfoText p,
-.persoonlijkeVaardigheden,
-.technischeVaardigheden {
+.sideinfotext p,
+.persoonlijkevaardigheden,
+.technischevaardigheden {
     margin-left: 20px;
 }
 
 .opleiding,
-.werkervaringCV,
+.werkervaringcv,
 .certificaten,
 .talen{
     border: 2px solid var(--button);
@@ -432,48 +432,48 @@ ul {
     margin-bottom: 20px;
 }
 
-.tegelOpleiding,
-.tegelErvaringCV {
+.tegelopleiding,
+.tegelervaringcv {
     padding: 12px 10px;
     border-top: 1px solid var(--accent)
 }
 
-.tegelOpleiding:first-of-type,
-.tegelErvaringCV:first-of-type,
+.tegelopleiding:first-of-type,
+.tegelervaringcv:first-of-type,
 .taal:first-of-type {
     border-top: none;
 }
 
-.nameContainer {
+.namecontainer {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 10px;
 }
 
-.tegelOpleiding h3,
-.tegelOpleiding h4,
-.tegelOpleiding p,
-.tegelErvaringCV h3,
-.tegelErvaringCV h4,
-.tegelErvaringCV p {
+.tegelopleiding h3,
+.tegelopleiding h4,
+.tegelopleiding p,
+.tegelervaringcv h3,
+.tegelervaringcv h4,
+.tegelervaringcv p {
     margin: 0;
 }
 
-.tegelOpleiding p,
-.tegelErvaringCV p {
+.tegelopleiding p,
+.tegelervaringcv p {
     font-size: 14px;
     white-space: nowrap;
 }
 
-.tegelOpleiding h4,
-.tegelErvaringCV h4 {
+.tegelopleiding h4,
+.tegelervaringcv h4 {
     margin-top: 4px;
     font-weight: normal;
     color: var(--text);
 }
 
-.tegelErvaringCV ul {
+.tegelervaringcv ul {
     margin: 8px 0 0 20px;
 }
 
@@ -533,14 +533,14 @@ ul {
     width: 100%;
 }
 
-.contactTiles {
+.contacttiles {
     display: flex;
     flex-direction: column;
     margin-left: 20px;
     margin-top: 20px;
 }
 
-.contactIcon {
+.contacticon {
     font-size: 30px;
     width: 50px;
     height: 50px;
@@ -556,30 +556,31 @@ ul {
     white-space: nowrap
 }
 
-.smallerIcon {
+.smallericon {
     font-size: 25px;
     margin-top: 10px;
 }
 
-.contactItem {
+.contactitem {
     display: flex;
     align-items: center;
 }
 
-.contactText {
+.contacttext {
     margin-right: 10px;
     color: var(--text);
 }
 
-.contactText h2 {
+.contacttext h2 {
     font-size: 1.17em;
+    margin-bottom: 2px;
 }
 
-.contactText a {
+.contacttext a {
     color: var(--text);
 }
 
-.contactForm {
+.contactform {
     padding: 20px;
     margin-top: 20px;
     background-color: var(--accent);
