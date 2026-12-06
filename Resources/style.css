@@ -26,7 +26,15 @@ h2 {
     font-size: 20px;
 }
 
-p {
+li {
+    padding: 2px;
+}
+
+h1, h2, h3, h4 {
+    color: var(--headings);
+}
+
+p, ul {
     color: var(--text);
 }
 
@@ -56,6 +64,7 @@ nav {
     font-weight: 800;
     transition: transform 0.3s ease;
     letter-spacing: -2px;
+    margin-left: 15px;
 }
 
 .logo-d {
@@ -183,24 +192,27 @@ a .meerinfoButton:hover {
 }
 
 .tile {
-    width: 270px;
-    height: 210px;
-    padding: 10px;
+    box-sizing: border-box;
+    width: 290px;
+    height: 100%;
+    padding: 20px;
     background-color: var(--accent);
     border-radius: 10px;
     border: 1px solid var(--button);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .tileimage {
-    width: 50px;
-    height: 50px;
-    padding: 30px;
-    margin: 20px auto;
+    width: 80px;
+    height: 80px;
+    margin: 0 0 10px 0;
     border-radius: 50%;
     background-color: var(--button);
     color: white;
-    text-align: center;
-    font-size: 30px;
+    font-size: 36px;
+    line-height: 1;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -215,6 +227,12 @@ a .meerinfoButton:hover {
 
 .tile h3, .tile p {
     text-align: center;
+}
+
+.navigationtiles a:nth-child(1) .tileimage,
+.navigationtiles a:nth-child(3) .tileimage {
+    padding-bottom: 6px;
+    box-sizing: border-box;
 }
 
 .navigationtiles a {
@@ -358,6 +376,18 @@ ul {
 
 .sideInfoText h2 {
     margin-top: 10px;
+}
+
+.persoonlijkeVaardigheden h4,
+.technischeVaardigheden h4 {
+    margin-bottom: 5px;
+}
+
+.persoonlijkeVaardigheden ul,
+.technischeVaardigheden ul,
+.interessesCV ul {
+    list-style-type: none;
+    margin: 10px;
 }
 
 .sideInfoText p, 
@@ -560,6 +590,7 @@ form button {
     border-radius: 5px;
     cursor: pointer;
     background-color: var(--button);
+    color: white;
 }
 
  .contactlink a:hover {
