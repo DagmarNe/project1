@@ -58,7 +58,6 @@ nav {
 
 .logo {
     display: inline-flex;
-    text-decoration: none;
     align-items: baseline;
     font-size: 32px;
     font-weight: 800;
@@ -92,7 +91,6 @@ nav a{
     margin-right: 20px;
     color: var(--text);
     border-bottom: 2px solid transparent;
-    text-decoration: none;
 }
 
 nav a.current{
@@ -145,7 +143,6 @@ nav a.current{
 
 a .meerinfoButton {
     color: white;
-    text-decoration: none;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -192,7 +189,6 @@ a .meerinfoButton:hover {
 }
 
 .tile {
-    box-sizing: border-box;
     width: 290px;
     height: 100%;
     padding: 20px;
@@ -218,13 +214,6 @@ a .meerinfoButton:hover {
     justify-content: center;
 }
 
-/* .tileimage p {
-    display: block;
-    width: 24px;
-    height: 2px;
-    background-color: black;
-} */
-
 .tile h3, .tile p {
     text-align: center;
 }
@@ -232,11 +221,9 @@ a .meerinfoButton:hover {
 .navigationtiles a:nth-child(1) .tileimage,
 .navigationtiles a:nth-child(3) .tileimage {
     padding-bottom: 6px;
-    box-sizing: border-box;
 }
 
 .navigationtiles a {
-    text-decoration: none;
     color: var(--text);
     transition: transform 0.3s ease;
 }
@@ -271,6 +258,7 @@ a .meerinfoButton:hover {
     border-radius: 10px;
     text-align: left;
     overflow: hidden;  
+    height: 232px;
 }
 
 .item img {
@@ -285,7 +273,15 @@ a .meerinfoButton:hover {
 }
 
 .itemtext {
-    margin-left: 15px; 
+    margin: 15px; 
+}
+
+.itemtext ul {
+    margin: 5px 50px;
+}
+
+.itemtext p {
+    margin-bottom: 2px;
 }
 
 /* werkervaring  */
@@ -297,7 +293,7 @@ a .meerinfoButton:hover {
 }
 
 .tegelErvaring {
-    border: 1px solid var(--button);
+    border: 2px solid var(--button);
     border-radius: 10px;
 }
 
@@ -324,15 +320,15 @@ ul {
 .vaardigheidText {
     margin-left: 20px;
     margin-top: 40px;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 .vaardigheden {
     display: flex;
     flex-wrap: wrap;
-    border: 1px solid var(--button);
+    border: 2px solid var(--button);
     border-radius: 10px;
-    margin-left: 20px;
+    margin-left: 60px;
     margin-bottom: 20px;
 }
 
@@ -340,6 +336,37 @@ ul {
     padding: 10px 20px;
     background-color: var(--accent);
     border-radius: 50px;
+    margin: 5px 5px;
+}
+
+/* timeline */
+.ervaring {
+    padding-left: 40px;
+}
+
+.tegelErvaring {
+    position: relative;
+}
+
+.tegelErvaring::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 18px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--button);
+}
+
+.tegelErvaring:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: -30px;                 
+    top: 27px;
+    width: 2px;
+    height: calc(100% + 10px);
+    background-color: var(--button);
 }
 
 /* CV */
@@ -356,7 +383,7 @@ ul {
 .profielFoto img {
     display: block;
     width: 200px;
-    margin: 20px auto 0;
+    margin: 30px auto 20px;
     border-radius: 50%;
     
 }
@@ -404,13 +431,6 @@ ul {
     border-radius: 10px;
     padding: 15px 20px;
     margin-bottom: 20px;
-}
-
-.opleiding h2,
-.werkervaringCV h2,
-.certificaten h2,
-.talen h2 {
-    margin: 0 0 10px 0;
 }
 
 .tegelOpleiding, 
@@ -608,5 +628,4 @@ footer {
 
 footer p {
     font-size: 14px;
-    color: var(--text);
 }
