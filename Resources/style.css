@@ -1,0 +1,565 @@
+:root{
+    --accent: #bdf7fa;
+    --button: #00B8C4;
+    --headings: #102A43;
+    --text: #304356;
+}
+
+/* Global Style settings */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+h1, h2, h3, p {
+    margin: 10px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+p {
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--button);
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: white;
+}
+
+.logo {
+    display: inline-flex;
+    text-decoration: none;
+    align-items: baseline;
+    font-size: 32px;
+    font-weight: 800;
+    transition: transform 0.3s ease;
+    letter-spacing: -2px;
+}
+
+.logo-d {
+    color: var(--headings);
+}
+
+.logo-n, .logo-dot {
+    color: var(--button);
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    margin: 2px;
+    padding: 0;
+}
+
+nav a{
+    display: block;
+    padding: 7px;
+    margin-right: 20px;
+    color: var(--text);
+    border-bottom: 2px solid transparent;
+    text-decoration: none;
+}
+
+nav a.current{
+    border-bottom-color:var(--button)
+}
+
+/* home page */ 
+#intro {
+    margin-top: 90px;
+    background-color: var(--accent);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#intro img {
+    width: 500px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.introText {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.meerinfoButton {
+    background-color: var(--button);
+    color: white;
+    width: 150px;
+    height: 30px;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 30px;
+    margin-top: 30px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+a .meerinfoButton {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow {
+    width: 30px;
+    margin-left: 10px;
+    color: white;
+}
+
+a .meerinfoButton:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.overmij {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.overmij img {
+    width: 400px;
+    height: 300px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border: 1px solid var(--button);
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.overmij div {
+    flex: 1;
+}
+
+.navigationtiles {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.tile {
+    width: 300px;
+    height: 200px;
+    margin-right: 20px;
+    padding: 10px;
+    background-color: var(--accent);
+    border-radius: 10px;
+    border: 1px solid var(--button);
+}
+
+.tileimage {
+    width: 50px;
+    height: 50px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background-color: var(--button);
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tileimage p {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: black;
+}
+
+.tile h3, .tile p {
+    text-align: center;
+}
+
+.navigationtiles a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.navigationtiles a:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* Interesses pagina */
+.intro {
+    margin-top: 90px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.tilecontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.item {
+    display: flex;
+    background-color: var(--accent);
+    border: 2px solid var(--button);
+    border-radius: 10px;
+    text-align: left;
+    overflow: hidden;  
+}
+
+.item img {
+    border-right: 2px solid var(--button);
+    background-color: white;
+    padding: 10px;
+    width: 350px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    flex-shrink: 0;   
+}
+
+.itemtext {
+    margin-left: 15px; 
+}
+
+/* werkervaring  */
+.ervaring {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.tegelErvaring {
+    border: 1px solid var(--button);
+    border-radius: 10px;
+}
+
+.tegelErvaring h3, .tegelErvaring p {
+    margin-left: 25px;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+ul {
+    margin-left: 40px;
+    margin-bottom: 15px;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 0;
+}
+
+.vaardigheidText {
+    margin-left: 20px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.vaardigheden {
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid var(--button);
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.vaardigheden p {
+    padding: 10px 20px;
+    background-color: var(--accent);
+    border-radius: 50px;
+}
+
+/* CV */
+.cv {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cvContent {
+    flex: 1;
+}
+
+.profielFoto img {
+    display: block;
+    width: 200px;
+    margin: 20px auto 0;
+    border-radius: 50%;
+    
+}
+
+.sideInfo {
+    background-color: var(--accent);
+    border: 2px solid var(--button);
+    border-radius: 10px;
+    width: 375px;
+    margin-left: 0;
+    margin-bottom: 20px;
+}
+
+.sideInfoText {
+    padding: 10px;
+}
+
+.sideInfoText h2 {
+    margin-top: 10px;
+}
+
+.sideInfoText p, 
+.persoonlijkeVaardigheden, 
+.technischeVaardigheden {
+    margin-left: 20px;
+}
+
+.opleiding, 
+.werkervaringCV, 
+.certificaten, 
+.talen{
+    border: 2px solid var(--button);
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+.opleiding h2,
+.werkervaringCV h2,
+.certificaten h2,
+.talen h2 {
+    margin: 0 0 10px 0;
+}
+
+.tegelOpleiding, 
+.tegelErvaringCV {
+    padding: 12px 10px;
+    border-top: 1px solid var(--accent)
+}
+
+.tegelOpleiding:first-of-type, 
+.tegelErvaringCV:first-of-type,
+.taal:first-of-type {
+    border-top: none;
+}
+
+.nameContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.tegelOpleiding h3, 
+.tegelOpleiding h4, 
+.tegelOpleiding p,
+.tegelErvaringCV h3, 
+.tegelErvaringCV h4, 
+.tegelErvaringCV p {
+    margin: 0;
+}
+
+.tegelOpleiding p,
+.tegelErvaringCV p {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.tegelOpleiding h4,
+.tegelErvaringCV h4 {
+    margin-top: 4px;
+    font-weight: normal;
+    color: var(--text);
+}
+
+.tegelErvaringCV ul {
+    margin: 8px 0 0 20px;
+}
+
+.certificaten table {
+    width: 100%;          
+    border-collapse: collapse;
+}
+
+.certificaten caption {
+    text-align: left;
+    padding: 0 10px 8px;
+    font-size: 14px;
+    color: var(--text);
+}
+
+.certificaten td {
+    padding: 12px 10px;
+    border-top: 1px solid var(--accent);
+    color: var(--text);
+}
+
+.certificaten tr:first-child td {
+    border-top: none;
+}
+
+.certificaten td:first-child {
+    font-weight: bold;
+}
+
+.certificaten td:last-child {
+    text-align: right;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.taal {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 10px;
+    border-top: 1px solid var(--accent);
+}
+
+.taal p {
+    margin: 0;
+}
+
+.taal p:last-child {
+    font-size: 14px;
+}
+
+.certificaten caption {
+    caption-side: bottom;
+    text-align: left;
+    padding: 8px 10px 0; 
+    font-size: 14px;
+    color: var(--text);
+}
+
+/* contact  */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.contactTiles {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.contactIcon {
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    padding: 5px;
+    background-color: var(--accent);
+    border: 1px solid var(--button);
+    border-radius: 5px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap
+}
+
+.smallerIcon {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.contactItem {
+    display: flex;
+    align-items: center;
+}
+
+.contactText {
+    margin-right: 10px;
+    color: var(--text);
+}
+
+.contactText h2 {
+    font-size: 1.17em;
+}
+
+.contactText a {
+    color: var(--text);
+}
+
+.contactForm {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: var(--accent);
+    border-radius: 10px;
+    width: 500px;
+    border: 2px solid var(--button)
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--button);
+}
+
+ .contactlink a:hover {
+    text-decoration: underline;
+}
