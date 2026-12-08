@@ -13,11 +13,11 @@
 }
 
 body {
+    background: #F7FCFD url('./afbeeldingen\ en\ iconen/achtergrond.jpg') center / cover no-repeat fixed;
     font-family: 'Inter', sans-serif;
     margin-left: 100px;
     margin-right: 100px;
-    background: #F7FCFD url('./afbeeldingen\ en\ iconen/achtergrond.jpg') center / cover no-repeat fixed;
-}
+}  
 
 h1, h2, h3, p {
     margin: 0 0 10px;
@@ -127,12 +127,12 @@ nav a{
 
 nav a:hover{
     background-color: rgba(255, 255, 255, 0.1);
-    color: white;
     border-bottom-color: var(--accent);
+    color: white;
 }
 
 nav a.current{
-    border-bottom-color:var(--accent)
+    border-bottom-color: var(--accent)
 }
 
 /* home page */
@@ -150,14 +150,14 @@ nav a.current{
 
 #intro {
     margin-top: 90px;
+    background-color: white;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
     border-radius: 10px;
-    display: flex;
     padding: 40px;
+    display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     align-items: center;
-    background-color: white;
 }
 
 #intro h1 {
@@ -196,8 +196,8 @@ nav a.current{
 .overmij li {
     padding: 5px 14px;
     background-color: var(--accent);
-    border-radius: 50px;
     color: var(--headings);
+    border-radius: 50px;
 }
 
 .meerinfobutton {
@@ -352,10 +352,10 @@ a .meerinfobutton:hover {
 /* Interesses pagina */
 .intro {
     margin-top: 90px;
+    margin-bottom: 20px;
     border-radius: 10px;
     display: flex;
     justify-content: space-between;
-    margin-bottom: 20px;
 }
 
 .tilecontainer {
@@ -375,7 +375,7 @@ a .meerinfobutton:hover {
     text-align: left;
     overflow: hidden;
     min-height: 232px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease box-shadow 0.3s ease;
 }
 
 .item:hover {
@@ -405,7 +405,7 @@ a .meerinfobutton:hover {
 .itemtext h2::after {
     content: "";
     display: block;
-    width: 40px;
+    width: 50px;
     height: 3px;
     margin-top: 8px;
     background-color: var(--button);
@@ -474,10 +474,7 @@ a .meerinfobutton:hover {
 .heading {
     display: flex;
     justify-content: space-between;
-    margin-top: 15px;
-    margin-left: 15px;
-    margin-right: 15px;
-    margin-bottom: 0;
+    margin: 15px 15px 15px 0;
 }
 
 .heading p {
@@ -555,8 +552,12 @@ a .meerinfobutton:hover {
 }
 
 @keyframes pulse {
-    0%   { box-shadow: 0 0 0 0 rgba(0, 131, 143, 0.6); }
-    100% { box-shadow: 0 0 0 12px rgba(0, 131, 143, 0); }
+    0%   { 
+        box-shadow: 0 0 0 0 rgba(0, 131, 143, 0.6); 
+    }
+    100% { 
+        box-shadow: 0 0 0 12px rgba(0, 131, 143, 0); 
+    }
 }
 
 .tegelervaring:first-child::before {
@@ -718,7 +719,6 @@ a .meerinfobutton:hover {
 
 .certificaten td {
     padding: 12px 10px;
-    border-top: 1px solid var(--accent);
     color: var(--text);
 }
 
@@ -740,7 +740,6 @@ a .meerinfobutton:hover {
     display: flex;
     justify-content: space-between;
     padding: 12px 10px;
-    border-top: 1px solid var(--accent);
 }
 
 .taal p {
@@ -772,7 +771,7 @@ a .meerinfobutton:hover {
     flex-direction: column;
     margin-left: 20px;
     margin-top: 20px;
-    gap: 15;
+    gap: 15px;
 }
 
 .contacticon {
