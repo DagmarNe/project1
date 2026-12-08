@@ -585,10 +585,16 @@ a .meerinfobutton:hover {
     flex: 1;
 }
 
-.cvcontent h2 {
+.cvcontent h2 { 
     padding-bottom: 8px;
     border-bottom: 3px solid var(--button);
     display: inline-block;
+}
+
+.sideinfo h2 {
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--accent);
+    display: inline-block; 
 }
 
 .profielfoto img {
