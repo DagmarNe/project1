@@ -375,7 +375,7 @@ a .meerinfobutton:hover {
     text-align: left;
     overflow: hidden;
     min-height: 232px;
-    transition: transform 0.3s ease box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .item:hover {
