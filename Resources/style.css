@@ -34,7 +34,7 @@ h1, h2, h3, h4 {
     color: var(--headings);
 }
 
-p, ul {
+p, ul, td {
     color: var(--text);
 }
 
@@ -583,6 +583,7 @@ ul {
 .contactform {
     padding: 20px;
     margin-top: 20px;
+    margin-right: 60px;
     background-color: var(--accent);
     border-radius: 10px;
     width: 600px;
